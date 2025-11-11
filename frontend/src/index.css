@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Inter", sans-serif;
+}
+
+@theme {
+  --font-heading: "Poppins", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+  --color-light-bluish: #E6EBF8;
+}
+
